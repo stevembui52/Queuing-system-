@@ -109,7 +109,7 @@ UI improvements
 
 👨‍💻 Author
 
-Kikiney Mwangi
+Stephen Mwangi
 Backend Developer | Node.js Enthusiast
 
 📜 License
