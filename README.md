@@ -1,10 +1,10 @@
-🎟 Real-Time Queue System (Node.js Only)
+#🎟 Real-Time Queue System (Node.js Only)
 
 A simple real-world queue & ticket management system built using pure Node.js (no Express), implementing Server-Sent Events (SSE) for real-time updates.
 
 This project simulates how small businesses like clinics, cyber cafés, banks, or service desks manage queues digitally.
 
-🚀 Features
+##🚀 Features
 
 Take tickets via a web interface
 
@@ -18,7 +18,7 @@ Built with Node.js core modules only
 
 No frameworks (no Express)
 
-🧠 What I Learned
+##🧠 What I Learned
 
 This project helped me practice:
 
@@ -36,17 +36,17 @@ Clean separation of logic (routes, utils, SSE)
 
 Low-level backend engineering concepts
 
-1️⃣ Clone the repo
+1️⃣ ##Clone the repo
 git clone https://github.com/your-username/queue-system.git
 cd queue-system
 
-2️⃣ Install Node.js
+2️⃣ ##Install Node.js
 
 Make sure Node.js v18+ is installed:
 
 node -v
 
-3️⃣ Start the server
+3️⃣ ##Start the server
 node server.js
 
 
@@ -54,15 +54,15 @@ You should see:
 
 Server is listening on port 3000
 
-4️⃣ Open in browser
+4️⃣ ##Open in browser
 
-Customer view:
+##Customer view:
 👉 http://localhost:3000
 
-Admin panel:
+##Admin panel:
 👉 http://localhost:3000/admin.html
 
-🔌 API Endpoints
+###🔌 API Endpoints
 Method	Endpoint	Description
 POST	/api/ticket	Generate a new ticket
 POST	/api/next	Serve next customer
@@ -71,7 +71,7 @@ GET	/api/stream	Real-time SSE updates
 
 This project uses Server-Sent Events (SSE) instead of polling or WebSockets to push updates instantly from the server to all connected clients.
 
-🛠 Tech Stack
+##🛠 Tech Stack
 
 Node.js (no frameworks)
 
@@ -81,7 +81,7 @@ JSON file as data store
 
 SSE for real-time communication
 
-📌 Why No Express?
+###📌 Why No Express?
 
 The goal was to:
 
@@ -93,7 +93,7 @@ Control request/response lifecycle
 
 Build real backend fundamentals
 
-📈 Possible Improvements
+##📈 Possible Improvements
 
 Replace JSON file with a real database
 
@@ -109,9 +109,9 @@ UI improvements
 
 👨‍💻 Author
 
-Kikiney Mwangi
+Stephen Mbui
 Backend Developer | Node.js Enthusiast
 
-📜 License
+##📜 License
 
 This project is open-source and free to use for learning and educational purposes.
