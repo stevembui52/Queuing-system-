@@ -107,13 +107,10 @@ Ticket timestamps
 
 UI improvements
 
-👨‍💻 Author
+##👨‍💻 Author
 
-<<<<<<< HEAD
 Stephen Mbui
-=======
-Stephen Mwangi
->>>>>>> cc3cfc64c4c5ec00db6eb63709528ded10cf2521
+
 Backend Developer | Node.js Enthusiast
 
 ##📜 License
